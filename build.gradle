@@ -1,0 +1,6 @@
+plugins { id 'com.android.application'; id 'org.jetbrains.kotlin.android' }
+android {
+ namespace 'com.task4money.smartbot'
+ compileSdk 35
+ defaultConfig { applicationId 'com.task4money.smartbot'; minSdk 23; targetSdk 35; versionCode 1; versionName '1.0' }
+}
